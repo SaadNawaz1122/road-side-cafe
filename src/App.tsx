@@ -97,10 +97,10 @@ function App() {
 
       {/* HEADER */}
       <header className="topbar">
-        <a className="brand" href="#home">
-          <span className="brand-mark"><ChefHat size={27}/></span>
-          <span>ROADSIDE<small>CAFE</small></span>
-        </a>
+       <a className="brand" href="#home">
+  <img className="brand-logo" src="/media/logo.png" alt="Roadside Cafe Logo"/>
+  <span>ROADSIDE<small>CAFE</small></span>
+</a>
 
         <nav className="desktop-nav">
           {nav.map(([label, href], i) => (
@@ -424,9 +424,9 @@ function App() {
   <div className="footer-main">
     <div className="footer-brand-section">
       <a className="brand footer-brand" href="#home">
-        <span className="brand-mark"><ChefHat size={27}/></span>
-        <span>ROADSIDE<small>CAFE</small></span>
-      </a>
+  <img className="brand-logo footer-logo" src="/media/logo.png" alt="Roadside Cafe Logo"/>
+  <span>ROADSIDE<small>CAFE</small></span>
+</a>
       <p className="footer-description">
         Good food, great moments. Experience the taste,
         warmth and hospitality of Roadside Cafe.
